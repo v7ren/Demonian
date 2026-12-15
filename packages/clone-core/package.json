@@ -1,0 +1,18 @@
+{
+  "name": "@demonian/clone-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./ssrf": "./src/ssrf.ts",
+    "./proxy-handler": "./src/proxy-handler.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@demonian/templates": "*",
+    "fflate": "^0.8.2"
+  }
+}

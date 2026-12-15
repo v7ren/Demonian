@@ -1,0 +1,20 @@
+{
+  "name": "demonian",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Browser-side website copier for Weebly and static HTML sites",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @demonian/web",
+    "dev:proxy": "npm run dev -w @demonian/proxy",
+    "build": "npm run build -w @demonian/web",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

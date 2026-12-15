@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: #12110f;
+  color: #f3ece4;
+}
+
+::selection {
+  background: #c45c32;
+  color: #fff8f2;
+}
